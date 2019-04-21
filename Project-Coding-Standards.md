@@ -1,5 +1,3 @@
-# Project Coding Standards
-
 These standards are for the code to look consistent.
 
 
@@ -17,7 +15,7 @@ These standards are for the code to look consistent.
   * Names are to be in `CamelCase`
   * Classes start with Capitals `MyClass`
   * Functions and variables start with lower case `myMethod`
-  * constants are all capitals `const int PI = 3;`
+  * Constants are all capitals `const int PI = 3;`
   * Member variables start with an underscore `_data`
 
 
