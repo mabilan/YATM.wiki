@@ -1,5 +1,3 @@
-A task contains a set of properties. Basic descriptions of the properties are detailed below.
-
 ## Task Properties/Members
 #### Name
 This is a string that contains the name that the user will 
