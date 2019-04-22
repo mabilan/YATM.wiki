@@ -3,7 +3,6 @@ A task contains a set of properties. Basic descriptions of the properties are de
 ## Task Properties/Members
 ### Name
 This is a string that contains the name that the user will 
-***
 see when a task is displayed.
 ### ID
 The id is an internal property that is used to deal with duplicate task.
