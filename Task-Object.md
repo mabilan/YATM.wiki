@@ -11,14 +11,55 @@ This is a number that is used to rank the urgency of the task. Urgency related t
 #### Category
 Categories are a user defined grouping of tasks. The groupings have default properties to allow for quicker entry of tasks.
 #### Duration
-This is the estimated length of time to complete the task.
+This is the estimated length of time to complete the task. This is stored as an integer number in minutes.
 #### Due Date
 The date that the task is due.
 #### Status 
-The status allows for denoting what state the task is in. Not Yet Started, WIP, Done, Not Going to Happen, Deferred. 
+The status allows for denoting what state the task is in. NOT_YET_STARTED, WORK_IN_PROGRESS, DONE, DEFERRED, NOT_GOING_TO_HAPPEN. 
 #### Recurrence
 This denotes if the task recurse, and if so on what interval.
 #### Amount Done
-The user enters the amount of time spend on the task, allowing for estimates of how much longer it will take to complete. Additionally, it can be used to look back and see how long tasks took.
+The user enters the amount of time spend on the task, allowing for estimates of how much longer it will take to complete. Additionally, it can be used to look back and see how long tasks took. This is an integer value in minutes.
 
 ***
+## Task Properties/Member Functions
+#### std::string getName()
+Returns a string containing the name of the task given by the user. Defaults to "New Task".
+
+#### void setName(std::string name);
+Set the _name member to a string.
+
+#### float getImportance();
+Returns a float value between 0 and 10.
+
+#### void setImportance(float);
+
+#### float getUrgency();
+Returns a float value between 0 and 10.
+
+#### void setUrgency(float);
+
+#### std::string getCategory();
+
+#### void setCategory(std::string category);
+
+#### std::string getDuration();
+
+#### void setDuration(int duration, std::string unit);
+
+#### status getStatus();
+
+#### void setStatus(status new_status);
+
+#### bool isRecurring();
+Returns true if the task is recurring.
+
+#### std::string getRecurrence();
+
+#### void setRecurrence(std::string recurrence);
+
+#### float getAmountCompleted();
+
+#### void setAmountCompleted(float);
+
+#### int getId();
