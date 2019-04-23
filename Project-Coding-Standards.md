@@ -12,9 +12,9 @@ These standards are for the code to look consistent.
 
 
 ## Naming Conventions
-  * Names are to be in `CamelCase`
+  * File names are 'lowercase'
   * Classes start with Capitals `MyClass`
-  * Functions and variables start with lower case `myMethod`
+  * Functions and variables start with lower case `camelCase`
   * Constants are all capitals `const int PI = 3;`
   * Member variables start with an underscore `_data`
 
