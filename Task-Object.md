@@ -23,25 +23,20 @@ The user enters the amount of time spend on the task, allowing for estimates of 
 
 ***
 ## Task Properties/Member Functions
-#### std::string getName()
-Returns a string containing the name of the task given by the user. Defaults to "New Task".
 
-#### void setName(std::string name);
-Set the _name member to a string.
+## Public Static Variables:
+`float MIN_IMPORTANCE` - Minimum importance. Scales slider bar min/max.
+`float MAX_IMPORTANCE` - Maximum importance. Scales slider bar min/max.
+`float MIN_URGENCY` - Minimum urgency. Scales slider bar min/max.
+`float MAX_URGENCY` - Maximum urgency. Scales slider bar min/max.
 
-#### float getImportance();
-Returns a float value between 0 and 10.
+## Public Member Attributes:
+`std::string name` - Name of the task given by the user. Defaults to "New Task"
+`float importance` - Importance of the task. Between [Task::MIN_IMPORTANCE, Task::MAX_IMPORTANCE]. Defaults to 0.
+`float urgency` - Urgency of the task. Between [Task::MIN_URGENCY, Task::MAX_URGENCY]. Defaults to 0.
+`std::shared_ptr<Category> ptrToCategory` - DEPRECATED.
 
-#### void setImportance(float);
-
-#### float getUrgency();
-Returns a float value between 0 and 10.
-
-#### void setUrgency(float);
-
-#### std::string getCategory();
-
-#### void setCategory(std::string category);
+## Public Member Functions
 
 #### std::string getDuration();
 
