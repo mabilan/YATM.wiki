@@ -1,1 +1,1 @@
-![UML Diagram for YATM](https://imgur.com/a/stNrhCo)
+![](imgur.com/stNrhCo)
