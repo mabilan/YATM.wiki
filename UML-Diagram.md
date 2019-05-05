@@ -1,1 +1,1 @@
-![](imgur.com/stNrhCo)
+![UML for YATM](https://i.imgur.com/XcS3AQx.png)
